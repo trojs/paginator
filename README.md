@@ -7,20 +7,32 @@ With this package you can easy create a pagination object.
 ## Example usage
 
 ```javascript
-import Paginator from '@trojs/paginator'
+import { Paginator } from '@trojs/paginator'
 
 /**
- * @typedef {import('@trojs/paginator').Pagination} Pagination
+ * @template T
+ * @typedef {import('@trojs/paginator').Pagination<T>} Pagination
  */
 
-/** @type {Pagination} */
- const results = Paginator({
+/**
+ * An item of the `items` array
+ * @typedef {{ id: number, name: string }} Item
+ */
+
+/** @type {Pagination<Item>} */
+const results = Paginator({
     items,
     page,
     size,
     url
-})
+}).data
+
+// results.items is typed as Item[]
+const firstId = results.items[0].id
 ```
+
+The `Pagination` and `Paginator` types are generic, so the type of `items`
+is carried over to `results.items`.
 
 ## fields
 
