@@ -48,7 +48,7 @@
     },
     "type": "module",
     "engines": {
-        "node": ">= 20"
+        "node": ">= 22"
     },
     "dependencies": {
         "@trojs/arrays": "^8.0.0",
