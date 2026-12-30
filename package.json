@@ -1,6 +1,6 @@
 {
     "name": "@trojs/paginator",
-    "version": "4.0.0",
+    "version": "4.1.0",
     "description": "Paginator",
     "files": [
         "src/paginator.js",
