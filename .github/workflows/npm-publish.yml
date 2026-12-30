@@ -53,6 +53,9 @@ jobs:
   publish-gpr:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write # Required to publish to GitHub Packages
     steps:
       - uses: actions/checkout@v7
         with:
