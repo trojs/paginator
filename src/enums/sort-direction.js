@@ -1,7 +1,5 @@
 import { Enum } from '@trojs/enum'
 
-/* eslint-disable sonarjs/public-static-readonly */
-
 /**
  * @typedef {object} SortDirectionEnum
  * @property {string} asc

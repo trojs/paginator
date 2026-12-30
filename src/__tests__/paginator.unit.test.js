@@ -103,7 +103,7 @@ const TestCases = [
   },
   {
     description:
-            'It should return the second page with 2 items and no next',
+      'It should return the second page with 2 items and no next',
     items: [1, 2, 3, 4],
     page: 1,
     size: 2,
@@ -300,7 +300,7 @@ const ErrorTestCases = [
   },
   {
     description:
-            'It should throw an error if the page number is to high or low',
+      'It should throw an error if the page number is to high or low',
     props: {
       items: [],
       page: 2
