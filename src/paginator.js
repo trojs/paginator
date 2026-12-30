@@ -11,13 +11,13 @@ import paginationLinksSchema from './schemas/pagination-links-schema.js'
 
 /**
  * Get a paginated result
- * @template T
+ * @template [T=object]
  * @typedef {{ cursors: Links, count: number, pages: number, size: number, page: number, items: T[] }} Pagination
  */
 
 /**
  * The paginator.
- * @template T
+ * @template [T=object]
  */
 class Paginator {
   constructor () {
@@ -296,7 +296,7 @@ class Paginator {
 
 /**
  * Create Pagination with the paginator builder
- * @template T
+ * @template [T=object]
  * @param {object} data
  * @param {T[]} data.items
  * @param {number|null=} data.page
